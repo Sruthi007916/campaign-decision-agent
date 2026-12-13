@@ -133,7 +133,7 @@ When sufficient supporting evidence is unavailable, the application avoids makin
 
 ## Author
 
-**Shruthi**
+**Sruthi**
 
 GitHub: [Sruthi007916](https://github.com/Sruthi007916)
 
